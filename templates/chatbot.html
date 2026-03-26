@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Simples</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <h1>Chat LogDev</h1>
+  </header>
+
+  <main>
+    <section class="mensagens" id="chat"></section>
+
+    <form id="form-chat">
+      <input type="text" id="mensagem" placeholder="Digite sua mensagem...">
+      <button type="submit">➤</button>
+    </form>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

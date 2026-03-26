@@ -1,0 +1,116 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+--back: #0d1117;
+--chat-bg: #161b22;
+--user-msg: #238636;
+--bot-msg: #30363d;
+--text: #e6edf3;
+--input: #21262d;
+}
+      
+body {
+    background: var(--back);
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    background-color: var(--header);
+    color: var(--text);
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+main {
+    width: 400px;
+    height: 600px;
+    margin: 40px auto;
+    background-color: var(--chat-bg);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.mensagens {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--text);
+    scrollbar-width: none; /* Firefox */
+   
+}
+
+.mensagens::-webkit-scrollbar {
+    display: none; /* Chrome, Safari e Edge */
+}
+
+.chat {
+    background-color: var(--bot-msg);
+    color: var(--text);
+    align-self: flex-start;
+    padding: 12px 16px;
+    border-radius: 20px 20px 20px 5px;
+    max-width: 75%;
+    word-wrap: break-word;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.resposta {
+    background-color: var(--user-msg);
+    color: #0a192f;
+    align-self: flex-end;
+    padding: 12px 16px;
+    border-radius: 20px 20px 5px 20px;
+    max-width: 75%;
+    word-wrap: break-word;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background-color: var(--chat-bg);
+    border-top: 1px solid #1f2a44;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-size: 14px;
+    background-color: var(--input);
+    color: var(--text);
+}
+
+button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    background-color: var(--user-msg);
+    color: #0a192f;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background-color: #52e0c4;
+}
